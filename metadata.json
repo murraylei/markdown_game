@@ -1,0 +1,5 @@
+{
+  "name": "Fashion Pricing Game",
+  "description": "A simulation game where you act as a retail manager to determine the optimal pricing strategy for a new fashion item over a 15-week season to maximize revenue.",
+  "requestFramePermissions": []
+}
